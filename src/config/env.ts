@@ -6,6 +6,7 @@ const envSchema = z.object({
         .default('development'),
     PORT: z.coerce.number().int().positive().default(3000),
     LOG_LEVEL: z.enum(['debug', 'info', 'warn', 'error']).default('info'),
+    SERVICE_NAME: z.string().default('my-service'),
 });
 
 const result = envSchema.safeParse(process.env);
