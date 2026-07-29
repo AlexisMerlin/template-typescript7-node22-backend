@@ -22,6 +22,7 @@ export default defineConfig([
         extends: [
             js.configs.recommended,
             ...tseslint.configs.recommendedTypeChecked,
+            ...tseslint.configs.stylisticTypeChecked,
         ],
         languageOptions: {
             globals: globals.node,

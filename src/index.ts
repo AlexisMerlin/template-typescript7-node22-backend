@@ -2,7 +2,7 @@ import { appConfig } from './config/env.js';
 import { createLogger } from './config/logger.js';
 
 const logger = createLogger('index', { module: 'main' });
-const message: string = 'Hello, TypeScript 7!';
+const message = 'Hello, TypeScript 7!';
 
 logger.info(message);
 logger.debug(
